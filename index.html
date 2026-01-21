@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Геодезист Николаев | Профессиональные геодезические услуги</title>
+    <meta name="description"
+        content="Геодезические услуги в Николаеве: вынос границ участка, топографическая съемка, исполнительная съемка. Опыт более 10 лет, современное оборудование.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .step-card {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .step-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: #3b82f6;
+        }
+
+        .section-divider {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section-divider::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: #3b82f6;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-900 text-white min-h-screen">
+    <!-- Header -->
+    <header class="bg-gray-800 border-b border-gray-700 sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-crosshairs text-blue-400 text-2xl"></i>
+                <span class="text-xl font-bold">Геодезист Николаев</span>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#services" class="hover:text-blue-400 transition-colors">Услуги</a>
+                <a href="#about" class="hover:text-blue-400 transition-colors">Опыт</a>
+                <a href="#process" class="hover:text-blue-400 transition-colors">Работа</a>
+                <a href="#portfolio" class="hover:text-blue-400 transition-colors">Примеры</a>
+                <a href="#contact" class="hover:text-blue-400 transition-colors">Контакты</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-toggle" class="md:hidden focus:outline-none">
+                <div class="w-6 h-6 flex flex-col justify-center space-y-1">
+                    <span class="w-full h-0.5 bg-white"></span>
+                    <span class="w-full h-0.5 bg-white"></span>
+                    <span class="w-full h-0.5 bg-white"></span>
+                </div>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav id="mobile-menu" class="md:hidden hidden bg-gray-800 border-t border-gray-700">
+            <div class="container mx-auto px-4 py-4 space-y-4">
+                <a href="#services" class="block py-2 hover:text-blue-400 transition-colors">Услуги</a>
+                <a href="#about" class="block py-2 hover:text-blue-400 transition-colors">Опыт</a>
+                <a href="#process" class="block py-2 hover:text-blue-400 transition-colors">Работа</a>
+                <a href="#portfolio" class="block py-2 hover:text-blue-400 transition-colors">Примеры</a>
+                <a href="#contact" class="block py-2 hover:text-blue-400 transition-colors">Контакты</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                Геодезические услуги в Николаеве
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
+                Профессиональные геодезические работы для частных лиц и бизнеса.
+                Точность, надежность и официальная документация.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:+380991234567"
+                    class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-lg font-semibold text-lg flex items-center justify-center gap-2 transition-colors shadow-lg">
+                    <i class="fas fa-phone-alt mr-2"></i>
+                    Позвонить сейчас
+                </a>
+                <a href="#contact"
+                    class="border-2 border-blue-600 text-blue-400 hover:bg-blue-600 hover:text-white px-8 py-4 rounded-lg font-semibold text-lg flex items-center justify-center gap-2 transition-colors">
+                    Оставить заявку
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 section-divider">Наши услуги</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    Полный спектр геодезических работ для решения любых задач
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-gray-700 p-6 rounded-lg card-hover">
+                    <div class="w-14 h-14 bg-blue-600 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fas fa-map-marked-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Вынос границ участка</h3>
+                    <p class="text-gray-300">Точное определение и установка границ земельного участка с межевыми знаками
+                    </p>
+                </div>
+
+                <div class="bg-gray-700 p-6 rounded-lg card-hover">
+                    <div class="w-14 h-14 bg-blue-600 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fas fa-mountain text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Топографическая съёмка</h3>
+                    <p class="text-gray-300">Создание подробного плана местности с учетом всех объектов и рельефа</p>
+                </div>
+
+                <div class="bg-gray-700 p-6 rounded-lg card-hover">
+                    <div class="w-14 h-14 bg-blue-600 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fas fa-file-contract text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Исполнительная съёмка</h3>
+                    <p class="text-gray-300">Контроль соответствия выполненных строительных работ проектной документации
+                    </p>
+                </div>
+
+                <div class="bg-gray-700 p-6 rounded-lg card-hover">
+                    <div class="w-14 h-14 bg-blue-600 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fas fa-hard-hat text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Геодезическое сопровождение</h3>
+                    <p class="text-gray-300">Полный комплекс геодезических работ на всех этапах строительства</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 section-divider">Почему выбирают нас</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    Доверяйте профессионалам с многолетним опытом и современным оборудованием
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6 bg-gray-800 rounded-lg card-hover">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-calendar-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">10+ лет опыта</h3>
+                    <p class="text-gray-400">Работаем в Николаеве и области с 2013 года</p>
+                </div>
+
+                <div class="text-center p-6 bg-gray-800 rounded-lg card-hover">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shield-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Лицензии и допуски</h3>
+                    <p class="text-gray-400">Официальные разрешения на выполнение геодезических работ</p>
+                </div>
+
+                <div class="text-center p-6 bg-gray-800 rounded-lg card-hover">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-microchip text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Современное оборудование</h3>
+                    <p class="text-gray-400">Точность измерений до миллиметра</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 section-divider">Как проходит работа</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    Простой и прозрачный процесс от первого контакта до завершения работ
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="step-card bg-gray-700 p-6 rounded-lg">
+                    <div class="text-blue-400 text-4xl font-bold mb-4">1</div>
+                    <h3 class="text-xl font-semibold mb-2">Консультация</h3>
+                    <p class="text-gray-400">Бесплатная консультация по телефону или онлайн</p>
+                </div>
+
+                <div class="step-card bg-gray-700 p-6 rounded-lg">
+                    <div class="text-blue-400 text-4xl font-bold mb-4">2</div>
+                    <h3 class="text-xl font-semibold mb-2">Выезд на объект</h3>
+                    <p class="text-gray-400">Выезд специалиста на место для оценки объема работ</p>
+                </div>
+
+                <div class="step-card bg-gray-700 p-6 rounded-lg">
+                    <div class="text-blue-400 text-4xl font-bold mb-4">3</div>
+                    <h3 class="text-xl font-semibold mb-2">Выполнение работ</h3>
+                    <p class="text-gray-400">Профессиональное выполнение геодезических измерений</p>
+                </div>
+
+                <div class="step-card bg-gray-700 p-6 rounded-lg">
+                    <div class="text-blue-400 text-4xl font-bold mb-4">4</div>
+                    <h3 class="text-xl font-semibold mb-2">Документация</h3>
+                    <p class="text-gray-400">Предоставление всех необходимых документов и отчетов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 section-divider">Примеры наших работ</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    Реальные проекты в Николаеве и области
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-800 rounded-lg overflow-hidden card-hover">
+                    <div class="bg-gray-700 h-48 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-map-marked-alt text-blue-400 text-5xl"></i>
+                            <p class="text-gray-400 mt-2">Топографическая съемка</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Участок в центре</h3>
+                        <p class="text-gray-400">Топографическая съемка участка под застройку в центре Николаева</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 rounded-lg overflow-hidden card-hover">
+                    <div class="bg-gray-700 h-48 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-ruler-combined text-blue-400 text-5xl"></i>
+                            <p class="text-gray-400 mt-2">Вынос границ</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Частный дом</h3>
+                        <p class="text-gray-400">Вынос границ и разбивка фундамента для частного дома в Корабельном
+                            районе</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 rounded-lg overflow-hidden card-hover">
+                    <div class="bg-gray-700 h-48 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-building text-blue-400 text-5xl"></i>
+                            <p class="text-gray-400 mt-2">Исполнительная съемка</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Многоэтажка</h3>
+                        <p class="text-gray-400">Исполнительная съемка многоэтажного жилого комплекса на Ингульской</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 section-divider">Отзывы клиентов</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mr-3 text-lg font-bold">
+                            АК
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Андрей К.</h4>
+                            <p class="text-gray-400 text-sm">Частный застройщик</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"Отличная работа! Границы участка определили точно, все документы
+                        оформлены правильно."</p>
+                </div>
+
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mr-3 text-lg font-bold">
+                            НС
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Строительная компания «НИКСТРОЙ»</h4>
+                            <p class="text-gray-400 text-sm">Руководитель проекта</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"Надежные партнеры. Работаем вместе уже 2 года, всегда в срок и
+                        качественно."</p>
+                </div>
+
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mr-3 text-lg font-bold">
+                            МВ
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Марина В.</h4>
+                            <p class="text-gray-400 text-sm">Владелец участка</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"Очень доволна сервисом. Все объяснили понятно, помогли с
+                        оформлением."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 section-divider">Свяжитесь с нами</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    Оставьте заявку или позвоните прямо сейчас
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div class="flex items-start space-x-4">
+                        <div class="mt-1">
+                            <i class="fas fa-phone text-blue-400 text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-gray-400">Телефон</p>
+                            <a href="tel:+380991234567" class="text-xl hover:text-blue-400 transition-colors block">
+                                +38 (099) 123-45-67
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div class="mt-1">
+                            <i class="fas fa-envelope text-blue-400 text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-gray-400">Email</p>
+                            <a href="mailto:info@geodesist-nikolaev.ua"
+                                class="text-xl hover:text-blue-400 transition-colors block">
+                                info@geodesist-nikolaev.ua
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div class="mt-1">
+                            <i class="fas fa-map-marker-alt text-blue-400 text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-gray-400">Адрес</p>
+                            <p class="text-xl">г. Николаев, ул. Геодезическая, 15</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-800 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold mb-4">Рабочие часы</h3>
+                        <p class="text-gray-400 flex items-center mb-2">
+                            <i class="far fa-clock mr-2 text-blue-400"></i>
+                            Пн-Пт: 8:00 - 18:00
+                        </p>
+                        <p class="text-gray-400 flex items-center mb-2">
+                            <i class="far fa-clock mr-2 text-blue-400"></i>
+                            Сб: 9:00 - 14:00
+                        </p>
+                        <p class="text-gray-400 flex items-center">
+                            <i class="far fa-clock mr-2 text-blue-400"></i>
+                            Вс: Выходной
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-gray-800 p-8 rounded-lg">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-400 mb-2">
+                                Имя
+                            </label>
+                            <input type="text" id="name" name="name" required
+                                class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent text-white"
+                                placeholder="Ваше имя">
+                        </div>
+
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-400 mb-2">
+                                Телефон
+                            </label>
+                            <input type="tel" id="phone" name="phone" required
+                                class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent text-white"
+                                placeholder="+38 (0XX) XXX-XX-XX">
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-400 mb-2">
+                                Сообщение
+                            </label>
+                            <textarea id="message" name="message" rows="4"
+                                class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent text-white"
+                                placeholder="Опишите вашу задачу..."></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 px-6 rounded-lg font-semibold transition-colors shadow-lg">
+                            Отправить заявку
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 border-t border-gray-700 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">
+                © 2026 Геодезист Николаев. Все права защищены.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function () {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Form submission
+        document.getElementById('contact-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // Get form values
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const message = document.getElementById('message').value;
+
+            // Show success message (in real app, this would send to server)
+            alert(`Спасибо за заявку, ${name}! Мы свяжемся с вами по номеру ${phone} в ближайшее время.`);
+
+            // Reset form
+            this.reset();
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function (e) {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuToggle = document.getElementById('menu-toggle');
+
+            if (!mobileMenu.contains(e.target) && !menuToggle.contains(e.target) && !mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Sticky header effect
+        window.addEventListener('scroll', function () {
+            const header = document.querySelector('header');
+            if (window.scrollY > 10) {
+                header.classList.add('shadow-lg', 'bg-gray-800/95');
+                header.classList.remove('bg-gray-800');
+            } else {
+                header.classList.remove('shadow-lg', 'bg-gray-800/95');
+                header.classList.add('bg-gray-800');
+            }
+        });
+    </script>
+</body>
+
+</html>
